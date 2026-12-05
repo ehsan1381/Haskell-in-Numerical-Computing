@@ -1,4 +1,21 @@
-ghci> [1..10]
-[1,2,3,4,5,6,7,8,9,10]
-ghci> [50,100..500]
-[50,100,150,200,250,300,350,400,450,500]
+ghci> :info Read
+type Read :: * -> Constraint
+class Read a where
+  readsPrec :: Int -> ReadS a
+  readList :: ReadS [a]
+  GHC.Internal.Read.readPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
+                                  a
+  GHC.Internal.Read.readListPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
+                                      [a]
+  {-# MINIMAL readsPrec | readPrec #-}
+        -- Defined in `GHC.Internal.Read'
+instance (Read a, Read b) => Read (Either a b)
+  -- Defined in `GHC.Internal.Data.Either'
+instance Read Bool -- Defined in `GHC.Internal.Read'
+instance Read Char -- Defined in `GHC.Internal.Read'
+instance Read Double -- Defined in `GHC.Internal.Read'
+instance Read Float -- Defined in `GHC.Internal.Read'
+instance Read Int -- Defined in `GHC.Internal.Read'
+instance Read Integer -- Defined in `GHC.Internal.Read'
+instance Read a => Read [a] -- Defined in `GHC.Internal.Read'
+...
