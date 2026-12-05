@@ -505,6 +505,32 @@ instance Num Word -- Defined in `GHC.Internal.Num'
 کلاس
 \hs{Ord}
 }
+برای ترتیب بخشیدن به یک نوع میتوان پس از تعریف نحوه مقایسه آنرا به این کلاس افزود. 
+\begin{latin}
+\begin{ghcode}
+ghci> :info Ord
+type Ord :: * -> Constraint
+class Eq a => Ord a where
+  compare :: a -> a -> Ordering
+  (<) :: a -> a -> Bool
+  (<=) :: a -> a -> Bool
+  (>) :: a -> a -> Bool
+  (>=) :: a -> a -> Bool
+  max :: a -> a -> a
+  min :: a -> a -> a
+  {-# MINIMAL compare | (<=) #-}
+        -- Defined in `GHC.Classes'
+instance Ord Integer -- Defined in `GHC.Num.Integer'
+...
+instance Ord Bool -- Defined in `GHC.Classes'
+instance Ord Char -- Defined in `GHC.Classes'
+instance Ord Double -- Defined in `GHC.Classes'
+instance Ord Float -- Defined in `GHC.Classes'
+instance Ord Int -- Defined in `GHC.Classes'
+instance Ord a => Ord [a] -- Defined in `GHC.Classes'
+...
+\end{ghcode}
+\end{latin}
 
 
 \subsection{
