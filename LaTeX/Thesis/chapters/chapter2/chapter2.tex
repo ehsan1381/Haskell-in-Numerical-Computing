@@ -433,10 +433,51 @@ $1, 2, 3, 4, 5, ...$
 کلاس
 \hs{Eq}
 }
+پیش از این به کلاس 
+\hs{Eq}
+مختصر اشاره کردیم. نوع هایی که در این کلاس قرار دارند میتوانند از توابع 
+\hs{(==)}
+ و 
+\hs{(\=)}
+ به ترتیب برای بررسی تساوی با عدم تساوی دو مقدار از یک نوع استفاده کنند. در محیط 
+\eng{GHCi}
+میتوان با دستور 
+\hs{:info}
+اطلاعاتی درباره تعریف این نماد ها (به عنوان توابعی با دو ورودی و بک خروجی) و انواعی که عضو این کلاس هستند به دست آوریم. بخشی از خروجی این دستور در اینجا حذف شده و با (...) جایگزین شده که مربوط به انواع کمی پیچیده تر است. 
+\begin{latin}
+\begin{ghcode}
+ghci> :info Eq
+type Eq :: * -> Constraint
+class Eq a where
+  (==) :: a -> a -> Bool
+  (/=) :: a -> a -> Bool
+  {-# MINIMAL (==) | (/=) #-}
+        -- Defined in `GHC.Classes'
+instance Eq Integer -- Defined in `GHC.Num.Integer'
+...
+instance Eq Bool -- Defined in `GHC.Classes'
+instance Eq Char -- Defined in `GHC.Classes'
+instance Eq Double -- Defined in `GHC.Classes'
+instance Eq Float -- Defined in `GHC.Classes'
+instance Eq Int -- Defined in `GHC.Classes'
+instance Eq a => Eq [a] -- Defined in `GHC.Classes'
+instance Eq Ordering -- Defined in `GHC.Classes'
+instance Eq a => Eq (Solo a) -- Defined in `GHC.Classes'
+...
+\end{ghcode}
+\end{latin}
+به طور خلاصه میبینیم که نماد های 
+\hs{==}
+ و 
+\hs{\=}
+ به صورت توابعی که دو ورودی از یک نوع میگیرند و یک خروجی 
+\hs{Bool}
+ میدهند تعریف شده اند. پس از آن در خطوط بعدی خروخی فهرست انواعی که عضو این کلاس هستند آورده شده.
 \subsection{
 کلاس
 \hs{Ord}
 }
+
 \subsection{
 کلاس
 \hs{Num}
