@@ -539,3 +539,62 @@ instance Ord a => Ord [a] -- Defined in `GHC.Classes'
 و 
 \hs{Show}
 }
+در هر زبانی انواع نیاز ب راهی برای نمایش با کاراکت ها دارند تا آنهارا بتوان روی صفحه طوری نمایش داد که برای کاربر قابل درک باشد. بدیهی است که اگر محیط متلب به جای نمایش اعشاری از نمایش 64 بیتی اعداد ممیز شناور استفاده میکرد کاربری متلب کاری بسیار سخت میشد. همه ی زبان ها راهی برای این تبدیل ها دارند. از آنجایی که در 
+\eng{Haskell}
+یک ابزار بسیار مهم در دست برنامه نویس تعریف انواع جدید است، کامپایلر نمیتواند راه مشخصی برای نشان دادن همه ی این انواع در خود تعریف کند. بنابراین زبان این وظیفه را به دوش برنامه نویس میگذارد تا نحوه تبدیل یک مقدار از یک نوع به رشته (
+\eng{String}
+ (
+را در زبان تعریف و سپس نوع را در کلاس 
+\hs{Show}
+ قرار دهد. این کلاس شامل توابعی برای نمایش رو صفحه است.
+\begin{latin}
+\begin{ghcode}
+ghci> :info Show
+type Show :: * -> Constraint
+class Show a where
+  showsPrec :: Int -> a -> ShowS
+  show :: a -> String
+  showList :: [a] -> ShowS
+  {-# MINIMAL showsPrec | show #-}
+        -- Defined in `GHC.Internal.Show'
+instance Show Double -- Defined in `GHC.Internal.Float'
+instance Show Float -- Defined in `GHC.Internal.Float'
+...
+instance Show Bool -- Defined in `GHC.Internal.Show'
+instance Show Char -- Defined in `GHC.Internal.Show'
+instance Show Int -- Defined in `GHC.Internal.Show'
+instance Show Integer -- Defined in `GHC.Internal.Show'
+instance Show a => Show [a] -- Defined in `GHC.Internal.Show'
+...
+\end{ghcode}
+\end{latin}
+کلاس 
+\hs{Read}
+دقیقا عکس همین روند است. نحوه تبدیل ورودی کاربر به یک نوع باید برای برنامه تعریف شده باشد. به شیوه تبدیل یک دستور شامل یک واژه، نماد مساوی، کروشه باز و بسته، فاصله و 
+\latin{;}
+در متلب فکر کنید. زبان متلب میداند چگونه آن رشته از نماد هارا به یک آرایه تبدیل کند.
+\begin{latin}
+\begin{ghcode}
+ghci> :info Read
+type Read :: * -> Constraint
+class Read a where
+  readsPrec :: Int -> ReadS a
+  readList :: ReadS [a]
+  GHC.Internal.Read.readPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
+                                  a
+  GHC.Internal.Read.readListPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
+                                      [a]
+  {-# MINIMAL readsPrec | readPrec #-}
+        -- Defined in `GHC.Internal.Read'
+instance (Read a, Read b) => Read (Either a b)
+  -- Defined in `GHC.Internal.Data.Either'
+instance Read Bool -- Defined in `GHC.Internal.Read'
+instance Read Char -- Defined in `GHC.Internal.Read'
+instance Read Double -- Defined in `GHC.Internal.Read'
+instance Read Float -- Defined in `GHC.Internal.Read'
+instance Read Int -- Defined in `GHC.Internal.Read'
+instance Read Integer -- Defined in `GHC.Internal.Read'
+instance Read a => Read [a] -- Defined in `GHC.Internal.Read'
+...
+\end{ghcode}
+\end{latin}
