@@ -473,15 +473,40 @@ instance Eq a => Eq (Solo a) -- Defined in `GHC.Classes'
  به صورت توابعی که دو ورودی از یک نوع میگیرند و یک خروجی 
 \hs{Bool}
  میدهند تعریف شده اند. پس از آن در خطوط بعدی خروخی فهرست انواعی که عضو این کلاس هستند آورده شده.
-\subsection{
-کلاس
-\hs{Ord}
-}
 
 \subsection{
 کلاس
 \hs{Num}
 }
+این کلاس شامل انواع عددی است. نماد های جمع، ضرب، قدر مطلق، قرینه،... برای این کلاس به صورت تابع تعریف شده اند. مشابه قبل 
+\begin{latin}
+\begin{ghcode}
+ghci> :info Num
+type Num :: * -> Constraint
+class Num a where
+  (+) :: a -> a -> a
+  (-) :: a -> a -> a
+  (*) :: a -> a -> a
+  negate :: a -> a
+  abs :: a -> a
+  signum :: a -> a
+  fromInteger :: Integer -> a
+  {-# MINIMAL (+), (*), abs, signum, fromInteger, (negate | (-)) #-}
+        -- Defined in `GHC.Internal.Num'
+instance Num Double -- Defined in `GHC.Internal.Float'
+instance Num Float -- Defined in `GHC.Internal.Float'
+instance Num Int -- Defined in `GHC.Internal.Num'
+instance Num Integer -- Defined in `GHC.Internal.Num'
+instance Num Word -- Defined in `GHC.Internal.Num'
+\end{ghcode}
+\end{latin}
+
+\subsection{
+کلاس
+\hs{Ord}
+}
+
+
 \subsection{
 کلاس
 \hs{Read}
