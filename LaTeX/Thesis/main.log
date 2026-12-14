@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.26)  5 DEC 2026 19:26
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.26)  14 DEC 2026 23:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2028,102 +2028,18 @@ Package hyperref Info: Link coloring ON on input line 123.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/m/n' will be
-(Font)              scaled to size 13.20007pt on input line 125.
+(Font)              scaled to size 13.20007pt on input line 127.
 [1
 
 ]
-File: ./styles/logo.jpg Graphic file (type bmp)
-<./styles/logo.jpg>
-LaTeX Font Info:    Font shape `TU/XBTitre(0)/m/n' will be
-(Font)              scaled to size 12.0pt on input line 125.
-LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
-(Font)              scaled to size 19.0081pt on input line 125.
-LaTeX Font Info:    Font shape `TU/XBTitre(0)/m/n' will be
-(Font)              scaled to size 17.28pt on input line 125.
-LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
-(Font)              scaled to size 15.84007pt on input line 125.
-LaTeX Font Info:    Font shape `TU/XBTitre(0)/m/n' will be
-(Font)              scaled to size 14.4pt on input line 125.
-
-! Undefined control sequence.
-\defpage ...} \par \bigskip زمان: \@timeofmeeting 
-                                                  \par \vskip 0.3cm مکان: \@...
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\defpage ...r \vskip 0.3cm مکان: \@placeofmeeting 
-                                                  \par \vskip 0.3cm \par هیئ...
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-\c@xcntdef=\count469
-! Undefined control sequence.
-<argument> \@supervisorB 
-                         
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@advisor 
-                     
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\defpage ...tdef}{1}\arabic {xcntdef}- \@refereeA 
-                                                  \ifthenelse {\equal {\@ref...
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@refereeAUniversity 
-                                
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\defpage ...tdef}{1}\arabic {xcntdef}- \@refereeB 
-                                                  \ifthenelse {\equal {\@ref...
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@refereeBUniversity 
-                                
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@refereeC 
-                      
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@refereeCUniversity 
-                                
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
-(Font)              scaled to size 13.20007pt on input line 125.
-! Undefined control sequence.
-\defpage ...ent چکیده: } \noindent \@talkabstract 
-                                                  \par \end {titlepage} 
-l.125 \defpage
-                 %{برای تولید اطلاعیه دفاع این دستور را فعال کنید}
-? 
-[1]
-File: ./styles/besmellah/156.jpg Graphic file (type bmp)
-<./styles/besmellah/156.jpg>
- [1]
 File: ./styles/logo.jpg Graphic file (type bmp)
 <./styles/logo.jpg>
 LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
 (Font)              scaled to size 27.36815pt on input line 127.
 LaTeX Font Info:    Font shape `TU/XBTitre(0)/m/n' will be
 (Font)              scaled to size 24.88pt on input line 127.
+LaTeX Font Info:    Font shape `TU/XBTitre(0)/m/n' will be
+(Font)              scaled to size 12.0pt on input line 127.
 
 ! Undefined control sequence.
 <argument> \@advisor 
@@ -2156,159 +2072,74 @@ l.127 \firstpage
                   %{ برای تولید صفحه اول پایان نامه این دستور را فعال کنید}
 ? 
 [1]
-File: ./styles/logo.jpg Graphic file (type bmp)
-<./styles/logo.jpg>
-
-! Undefined control sequence.
-\approvalpage ...5cm { در تاریخ \ \@dateofmeeting 
-                                                  \^^Mتوسط کمیته تخصصی زیر م...
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-\c@cntdef=\count470
-! Undefined control sequence.
-<argument> \@supervisorB 
-                         
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@advisor 
-                     
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\approvalpage ... داور ۱ \hspace *{4cm}\@refereeA 
-                                                  \par \bigskip \hspace *{.2...
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\approvalpage ... داور ۲ \hspace *{4cm}\@refereeB 
-                                                  \par \ifthenelse {\equal {...
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-<argument> \@refereeC 
-                      
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-! Undefined control sequence.
-\approvalpage ... \hspace *{2.65cm} \@coordinator 
-                                                  } \end {titlepage} 
-l.128 \approvalpage
-                    %{برای تولید صفحه صورتجلسه دفاعیه  این دستور را فعال کنید}
-? 
-[1]
-LaTeX Font Info:    Font shape `TU/IranNastaliq(0)/m/n' will be
-(Font)              scaled to size 15.55188pt on input line 129.
-LaTeX Font Info:    Font shape `TU/IranNastaliq(0)/m/n' will be
-(Font)              scaled to size 22.39185pt on input line 129.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 129
-.
+LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
+(Font)              scaled to size 27.36815pt on input line 135.
+ (main.toc
+LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
+(Font)              scaled to size 13.20007pt on input line 1.
+LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/b/n' will be
+(Font)              scaled to size 13.20007pt on input line 3.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
  (D:\Applications\MikTex\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 129
-.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
 
 (D:\Applications\MikTex\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 12
-9.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 4.
+
 
 (D:\Applications\MikTex\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 27.36815pt on input line 129.
+(Font)              scaled to size 13.20007pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 22.81412pt on input line 129.
+(Font)              scaled to size 8.80005pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 19.0081pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <24.88> not ava
-ilable
-(Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 27.36815pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <20.74> not ava
-ilable
-(Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 22.81412pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <17.28> not ava
-ilable
-(Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 19.0081pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 27.36815pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 22.81412pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 19.0081pt on input line 129.
-LaTeX Font Info:    Font shape `TU/IranNastaliq(0)/m/n' will be
-(Font)              scaled to size 12.9599pt on input line 129.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/m/n' will be
-(Font)              scaled to size 15.84007pt on input line 129.
- [1]
-LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
-(Font)              scaled to size 15.84007pt on input line 130.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 13.20007pt on input line 130.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 8.80005pt on input line 130.
-LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/n' will be
-(Font)              scaled to size 6.60004pt on input line 130.
+(Font)              scaled to size 6.60004pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <12> not availa
 ble
 (Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 130.
+ine 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 13.20007pt on input line 130.
+(Font)              scaled to size 13.20007pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <8> not availab
 le
 (Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 130.
+ine 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 8.80005pt on input line 130.
+(Font)              scaled to size 8.80005pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/bx/n' in size <6> not availab
 le
 (Font)              Font shape `TU/ParsiDigits(1)/b/n' tried instead on input l
-ine 130.
+ine 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/b/n' will be
-(Font)              scaled to size 6.60004pt on input line 130.
+(Font)              scaled to size 6.60004pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 13.20007pt on input line 130.
+(Font)              scaled to size 13.20007pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 8.80005pt on input line 130.
+(Font)              scaled to size 8.80005pt on input line 4.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(1)/m/it' will be
-(Font)              scaled to size 6.60004pt on input line 130.
- [1]
-LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
-(Font)              scaled to size 27.36815pt on input line 131.
- [1] (main.toc
-LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/b/n' will be
-(Font)              scaled to size 13.20007pt on input line 3.
+(Font)              scaled to size 6.60004pt on input line 4.
 LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/n' will be
 (Font)              scaled to size 13.20007pt on input line 7.
 LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/b/n' will be
 (Font)              scaled to size 13.20007pt on input line 10.
-
-[7
+ [7
 
 ])
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
- [8] (abstracts/farsi_abstract.tex
+ [8]
+(abstracts/farsi_abstract.tex
+LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
+(Font)              scaled to size 15.84007pt on input line 5.
+LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
+(Font)              scaled to size 15.84007pt on input line 5.
 LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
 (Font)              scaled to size 12.04506pt on input line 8.
 ) [9] (chapters/other/introduction.tex
@@ -2326,6 +2157,8 @@ Package natbib Warning: Citation `RefOPFGP' on page ده undefined on input line
 فصل 1.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/b/n' will be
 (Font)              scaled to size 27.36815pt on input line 3.
+LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
+(Font)              scaled to size 19.0081pt on input line 9.
 LaTeX Font Info:    Font shape `TU/Yas(0)/b/n' will be
 (Font)              scaled to size 19.0081pt on input line 9.
 LaTeX Font Info:    Font shape `TU/ParsiDigits(0)/b/n' will be
@@ -2546,7 +2379,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [14]
 \openout7 = `main.listing'.
 
- (main.listing)) (references/references.tex
+ (main.listing)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.44156pt, for example:
@@ -2555,10 +2388,32 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.44156pt}.
 
 [15]
+\openout7 = `main.listing'.
+
+ (main.listing)
+\openout7 = `main.listing'.
+
+ (main.listing)) (references/references.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.58981pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.58981pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.58981pt}.
+
+[16]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[17]
 
 Package natbib Warning: Empty `thebibliography' environment on input line 21.
 
-) [16
+) [18
 
 ] (dictionaries/dictionary_farsi_to_english.tex
 Underfull \hbox (badness 10000) in paragraph at lines 10--12
@@ -2590,7 +2445,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 41--42
 [][]
  []
 
-[17
+[19
 
 
 ]
@@ -2635,7 +2490,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[18]
+[20]
 Underfull \hbox (badness 10000) in paragraph at lines 85--88
 [][]
  []
@@ -2658,7 +2513,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[19] (dictionaries/dictionary_english_to_farsi.tex
+[21] (dictionaries/dictionary_english_to_farsi.tex
 Underfull \hbox (badness 10000) in paragraph at lines 11--13
 [][]
  []
@@ -2673,7 +2528,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--41
 [][]
  []
 
-[20
+[22
 
 
 ]
@@ -2708,7 +2563,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[21]
+[23]
 Underfull \hbox (badness 10000) in paragraph at lines 96--97
 [][]
  []
@@ -2730,7 +2585,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[22]
+[24]
 Underfull \hbox (badness 10000) in paragraph at lines 126--137
 [][]
  []
@@ -2757,7 +2612,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[23]
+[25]
 Underfull \hbox (badness 10000) in paragraph at lines 173--174
 [][]
  []
@@ -2772,7 +2627,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 189--190
 [][]
  []
 
-) (lists/list_of_symbols.tex
+)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2780,132 +2635,26 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[24]
-LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
-(Font)              scaled to size 8.80005pt on input line 7.
-LaTeX Font Info:    Font shape `TU/Yas(0)/m/n' will be
-(Font)              scaled to size 6.60004pt on input line 7.
-
-Underfull \hbox (badness 10000) in paragraph at lines 7--8
-[][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 9--13
-[][]
- []
-
-) [25
-
-] (lists/list_of_abbreviation.tex
-Underfull \hbox (badness 10000) in paragraph at lines 7--8
-[][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 9--14
-[][]
- []
-
-) [26
-
-
-] (abstracts/english_abstract.tex
-
-Package fancyhdr Warning: \fancyhead's `E' option without twoside option is use
-less.
-(fancyhdr)                Please consider using the `twoside' option on input l
-ine 2.
-
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(1)/m/n' will be
-(Font)              scaled to size 10.79993pt on input line 5.
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(1)/b/n' will be
-(Font)              scaled to size 10.79993pt on input line 8.
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(1)/m/n' will be
-(Font)              scaled to size 9.85492pt on input line 41.
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/n' will be
-(Font)              scaled to size 12.04506pt on input line 45.
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(1)/m/it' will be
-(Font)              scaled to size 9.85492pt on input line 48.
-) [27
+[26]
+! Missing $ inserted.
+<inserted text> 
+                $
+l.176 \%input{./lists/list_
+                           of_abbreviation}
+? 
+! Extra }, or forgotten $.
+l.176 \%input{./lists/list_of_abbreviation}
+                                           
+? 
+! Missing $ inserted.
+<inserted text> 
+                $
+l.178 \cleardoublepage
+                      
+? 
+[27
 
 ]
-File: ./styles/Elogo.png Graphic file (type bmp)
-<./styles/Elogo.png>
-LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/n' will be
-(Font)              scaled to size 19.0081pt on input line 182.
-
-! Undefined control sequence.
-\Eapprovalpage ...he thesis committee, on \@Edate 
-                                                  \par \vskip .8cm \par \set...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-<argument> \@EsupervisorB 
-                          
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-<argument> \@Eadvisor 
-                      
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ...1}\arabic {cntdef}- \@ErefereeA 
-                                                  , \@refereeAdegree \ (Exam...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ... \@ErefereeA , \@refereeAdegree 
-                                                  \ (Examiner) \vskip .4cm \...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ...1}\arabic {cntdef}- \@ErefereeB 
-                                                  , \@refereeBdegree \ (Exam...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ... \@ErefereeB , \@refereeBdegree 
-                                                  \ (Examiner) \vskip .4cm \...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-<argument> \@refereeC 
-                      
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ...\vskip .5cm \par \@Ecoordinator 
-                                                  , \@coordinatordegree \ (D...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-! Undefined control sequence.
-\Eapprovalpage ...ordinator , \@coordinatordegree 
-                                                  \ (Department graduate coo...
-l.182 \Eapprovalpage
-                     %{برای تولید صفحه صورتجلسه انگلیسی دفاعیه  این دستور را...
-
-? 
-[1]
 File: ./styles/Elogo.png Graphic file (type bmp)
 <./styles/Elogo.png>
 
@@ -2933,7 +2682,9 @@ l.183 \lastpage
 l.183 \lastpage
                
 ? 
-[1]
+[1
+
+]
 
 Package natbib Warning: There were undefined citations.
 
@@ -2942,16 +2693,27 @@ Package natbib Warning: There were undefined citations.
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: E1EEC82E0D0406EB88A1FB64CD990F5E;4968.
- ) 
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 7F14778BE11339B87DBA34EBBC26E2C4;5206
+(rerunfilecheck)             After:  05B284217836096929A1C6E2B396635E;4868.
+ )
+(\end occurred inside a group at level 1)
+
+### simple group (level 1) entered at line 176 ({)
+### bottom level 
 Here is how much of TeX's memory you used:
- 49499 strings out of 402986
- 1173139 string characters out of 5453057
- 2167034 words of memory out of 5000000
- 77183 multiletter control sequences out of 15000+600000
- 639369 words of font info for 210 fonts, out of 8000000 for 9000
+ 49365 strings out of 402986
+ 1168586 string characters out of 5453057
+ 2165745 words of memory out of 5000000
+ 77083 multiletter control sequences out of 15000+600000
+ 634036 words of font info for 164 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  104i,13n,120p,1226b,2341s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (41 pages).
+Output written on main.pdf (34 pages).

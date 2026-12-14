@@ -1,21 +1,8 @@
-ghci> :info Read
-type Read :: * -> Constraint
-class Read a where
-  readsPrec :: Int -> ReadS a
-  readList :: ReadS [a]
-  GHC.Internal.Read.readPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
-                                  a
-  GHC.Internal.Read.readListPrec :: GHC.Internal.Text.ParserCombinators.ReadPrec.ReadPrec
-                                      [a]
-  {-# MINIMAL readsPrec | readPrec #-}
-        -- Defined in `GHC.Internal.Read'
-instance (Read a, Read b) => Read (Either a b)
-  -- Defined in `GHC.Internal.Data.Either'
-instance Read Bool -- Defined in `GHC.Internal.Read'
-instance Read Char -- Defined in `GHC.Internal.Read'
-instance Read Double -- Defined in `GHC.Internal.Read'
-instance Read Float -- Defined in `GHC.Internal.Read'
-instance Read Int -- Defined in `GHC.Internal.Read'
-instance Read Integer -- Defined in `GHC.Internal.Read'
-instance Read a => Read [a] -- Defined in `GHC.Internal.Read'
-...
+ghci> let triple x = 3 * x
+ghci> triple 5
+15
+ghci> triple "f"
+<interactive>:4:1: error: [GHC-39999]
+    * No instance for `Num String' arising from a use of `triple'
+    * In the expression: triple "f"
+      In an equation for `it': it = triple "f"
