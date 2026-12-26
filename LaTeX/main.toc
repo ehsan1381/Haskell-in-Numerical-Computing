@@ -21,6 +21,15 @@
 \contentsline {subsection}{\numberline {2.3.4} کلاس \lr {\textup {Read}} و \lr {\textup {Show}} }{14}{subsection.2.3.4}%
 \contentsline {section}{\numberline {2.4} توابع }{16}{section.2.4}%
 \contentsline {section}{\numberline {2.5} مثال ها }{17}{section.2.5}%
-\contentsline {chapter}{\text {\rl {کتاب‌نامه}}}{18}{chapter*.3}%
-\contentsline {chapter}{واژه‌نامه فارسی به انگلیسی}{19}{chapter*.4}%
-\contentsline {chapter}{واژه‌نامه انگلیسی به فارسی}{22}{chapter*.5}%
+\contentsline {chapter}{\numberline {3} روش های عددی }{18}{chapter.3}%
+\contentsline {section}{\numberline {3.1} ریشه یابی عددی }{19}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1} روش و الگوریتم }{19}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2} پیاده سازی در \lr {\textup {MATLAB}} }{19}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3} پیاده سازی در \lr {\textup {Haskell}} }{19}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2} انتگرال گیری عددی }{19}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1} روش و الگوریتم }{19}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2} پیاده سازی در \lr {\textup {MATLAB}} }{19}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3} پیاده سازی در \lr {\textup {Haskell}} }{19}{subsection.3.2.3}%
+\contentsline {chapter}{\text {\rl {کتاب‌نامه}}}{20}{chapter*.3}%
+\contentsline {chapter}{واژه‌نامه فارسی به انگلیسی}{21}{chapter*.4}%
+\contentsline {chapter}{واژه‌نامه انگلیسی به فارسی}{24}{chapter*.5}%
